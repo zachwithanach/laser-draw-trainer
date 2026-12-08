@@ -185,3 +185,5 @@ deviceId, and show Zach these names instead of the numbers.
 
 Confirmed with test tabs on 2026-11-16. A deviceId that isn't in this
 table is new or unknown. Ask Zach before using it.
+
+- Claude in Chrome: never call tabs_close_mcp or close any tab Claude opened. Leave every tab open at the end of every turn until I explicitly say "I'm done" or "close the tabs." A task looking finished does not count as me saying I'm done.
